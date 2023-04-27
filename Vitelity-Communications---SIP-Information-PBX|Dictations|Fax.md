@@ -1,7 +1,7 @@
-SIP information for Phone Registration
-Extension: 5000
-Password DrSc1be20!*
-Domain: xynyx.com
+**SIP information for VOIP Phone Registration**
+|Extension: 5000
+|Password DrSc1be20!*
+|Domain: xynyx.com
 ______________________________________________________________________________
 
 Add External IP of Firewall Remote API for Fax|PBX|Dictation Servers 
